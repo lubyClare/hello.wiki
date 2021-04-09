@@ -13,6 +13,5 @@ public class helloworld {
 		System.out.println("Hello programer");
 	}
 
-}
-
+} ctrl+F11 run
 ...
